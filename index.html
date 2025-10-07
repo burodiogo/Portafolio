@@ -1,0 +1,225 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Portafolio de Proyectos | Diego Buri</title>
+    <!-- Carga de Tailwind CSS para estilos modernos y responsive -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    <style>
+        /* Configuración de la fuente Inter y estilos base */
+        html { 
+            /* Desplazamiento suave para la navegación */
+            scroll-behavior: smooth; 
+        }
+        body { font-family: 'Inter', sans-serif; background-color: #f7f7f7; }
+        .hero-background {
+            /* Fondo de color vibrante para la sección principal */
+            background: linear-gradient(135deg, #1f2937 0%, #0d121c 100%);
+        }
+        .project-card {
+            /* Estilo y transición para las tarjetas de proyecto */
+            transition: transform 0.3s ease, box-shadow 0.3s ease;
+            box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+        }
+        .project-card:hover {
+            /* Efecto al pasar el ratón */
+            transform: translateY(-5px);
+            box-shadow: 0 10px 15px rgba(0, 0, 0, 0.2);
+        }
+    </style>
+</head>
+<body class="text-gray-800">
+
+    <!-- Navbar/Menú de Navegación -->
+    <header class="sticky top-0 z-50 bg-white shadow-md">
+        <nav class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-3 flex justify-between items-center">
+            <div class="text-2xl font-bold text-gray-900">
+                Diego Buri <span class="text-indigo-600">Dev</span>
+            </div>
+            <div class="space-x-4">
+                <a href="#inicio" class="text-gray-600 hover:text-indigo-600 transition duration-300">Inicio</a>
+                <a href="#proyectos" class="text-gray-600 hover:text-indigo-600 transition duration-300">Proyectos</a>
+                <a href="#habilidades" class="text-gray-600 hover:text-indigo-600 transition duration-300">Habilidades</a>
+                <a href="#contacto" class="text-gray-600 hover:text-indigo-600 transition duration-300">Contacto</a>
+            </div>
+        </nav>
+    </header>
+
+    <!-- Sección de Inicio (Hero) -->
+    <section id="inicio" class="hero-background text-white pt-20 pb-24 sm:pt-32 sm:pb-40">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 text-center">
+            <div class="w-32 h-32 rounded-full mx-auto mb-6 bg-gray-300 overflow-hidden shadow-xl border-4 border-indigo-500">
+                <!-- Placeholder para tu foto de perfil con tus iniciales -->
+                <img src="https://placehold.co/128x128/ffffff/374151?text=DB" alt="Foto de Perfil" class="w-full h-full object-cover">
+            </div>
+            <h1 class="text-5xl sm:text-7xl font-extrabold mb-4 leading-tight">
+                Hola, soy <span class="text-indigo-400">Diego Buri</span>
+            </h1>
+            <p class="text-xl sm:text-2xl text-indigo-200 mb-8 max-w-3xl mx-auto">
+                Desarrollador Full-Stack con pasión por crear soluciones web eficientes y experiencias digitales impactantes.
+            </p>
+            <a href="#proyectos" class="inline-block bg-indigo-600 hover:bg-indigo-700 text-white font-bold py-3 px-8 rounded-full transition duration-300 transform hover:scale-105 shadow-lg">
+                Ver Proyectos
+            </a>
+        </div>
+    </section>
+
+    <!-- Sección de Proyectos (El corazón del portafolio) -->
+    <section id="proyectos" class="py-16 sm:py-24 bg-white">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <h2 class="text-4xl font-extrabold text-center mb-12 text-gray-900">
+                Mis Proyectos Recientes
+            </h2>
+
+            <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-10">
+                
+                <!-- Tarjeta de Proyecto 1 -->
+                <div class="project-card bg-gray-50 rounded-xl overflow-hidden border border-gray-200">
+                    <!-- Placeholder de Imagen del proyecto -->
+                    <img src="https://placehold.co/600x400/1e3a8a/ffffff?text=E-Commerce+App" alt="Captura de Pantalla Proyecto 1" class="w-full h-48 object-cover">
+                    <div class="p-6">
+                        <h3 class="text-2xl font-bold text-gray-900 mb-2">Plataforma E-Commerce</h3>
+                        <p class="text-gray-600 mb-4 text-sm">
+                            Desarrollo completo de una tienda online escalable usando React y Firebase para la gestión de inventario y pagos.
+                        </p>
+                        <div class="flex flex-wrap gap-2 mb-4">
+                            <span class="bg-indigo-100 text-indigo-800 text-xs font-semibold px-2 py-0.5 rounded-full">React</span>
+                            <span class="bg-indigo-100 text-indigo-800 text-xs font-semibold px-2 py-0.5 rounded-full">Firebase</span>
+                            <span class="bg-indigo-100 text-indigo-800 text-xs font-semibold px-2 py-0.5 rounded-full">Stripe</span>
+                        </div>
+                        <a href="https://ejemplo.com/proyecto1" target="_blank" class="text-indigo-600 hover:text-indigo-800 font-semibold flex items-center">
+                            Ver Proyecto Online 
+                            <svg class="w-4 h-4 ml-1" fill="none" stroke="currentColor" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M10 6H6a2 2 0 00-2 2v10a2 2 0 002 2h10a2 2 0 002-2v-4m-4-4l-5 5m5-5v4h4"></path></svg>
+                        </a>
+                    </div>
+                </div>
+
+                <!-- Tarjeta de Proyecto 2 -->
+                <div class="project-card bg-gray-50 rounded-xl overflow-hidden border border-gray-200">
+                    <img src="https://placehold.co/600x400/10b981/ffffff?text=Landing+Page+Ventas" alt="Captura de Pantalla Proyecto 2" class="w-full h-48 object-cover">
+                    <div class="p-6">
+                        <h3 class="text-2xl font-bold text-gray-900 mb-2">Generador de Leads</h3>
+                        <p class="text-gray-600 mb-4 text-sm">
+                            Landing page de alta conversión optimizada para SEO y velocidad de carga, usando Next.js y Tailwind.
+                        </p>
+                        <div class="flex flex-wrap gap-2 mb-4">
+                            <span class="bg-green-100 text-green-800 text-xs font-semibold px-2 py-0.5 rounded-full">Next.js</span>
+                            <span class="bg-green-100 text-green-800 text-xs font-semibold px-2 py-0.5 rounded-full">Tailwind</span>
+                            <span class="bg-green-100 text-green-800 text-xs font-semibold px-2 py-0.5 rounded-full">SEO</span>
+                        </div>
+                        <a href="https://ejemplo.com/proyecto2" target="_blank" class="text-indigo-600 hover:text-indigo-800 font-semibold flex items-center">
+                            Ver Proyecto Online 
+                            <svg class="w-4 h-4 ml-1" fill="none" stroke="currentColor" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M10 6H6a2 2 0 00-2 2v10a2 2 0 002 2h10a2 2 0 002-2v-4m-4-4l-5 5m5-5v4h4"></path></svg>
+                        </a>
+                    </div>
+                </div>
+
+                <!-- Tarjeta de Proyecto 3 -->
+                <div class="project-card bg-gray-50 rounded-xl overflow-hidden border border-gray-200">
+                    <img src="https://placehold.co/600x400/9333ea/ffffff?text=Dashboard+Analitico" alt="Captura de Pantalla Proyecto 3" class="w-full h-48 object-cover">
+                    <div class="p-6">
+                        <h3 class="text-2xl font-bold text-gray-900 mb-2">Panel de Control Analítico</h3>
+                        <p class="text-gray-600 mb-4 text-sm">
+                            Dashboard para visualizar métricas de negocio en tiempo real. Construido con Angular y Chart.js.
+                        </p>
+                        <div class="flex flex-wrap gap-2 mb-4">
+                            <span class="bg-purple-100 text-purple-800 text-xs font-semibold px-2 py-0.5 rounded-full">Angular</span>
+                            <span class="bg-purple-100 text-purple-800 text-xs font-semibold px-2 py-0.5 rounded-full">Chart.js</span>
+                            <span class="bg-purple-100 text-purple-800 text-xs font-semibold px-2 py-0.5 rounded-full">TypeScript</span>
+                        </div>
+                        <a href="https://ejemplo.com/proyecto3" target="_blank" class="text-indigo-600 hover:text-indigo-800 font-semibold flex items-center">
+                            Ver Proyecto Online 
+                            <svg class="w-4 h-4 ml-1" fill="none" stroke="currentColor" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M10 6H6a2 2 0 00-2 2v10a2 2 0 002 2h10a2 2 0 002-2v-4m-4-4l-5 5m5-5v4h4"></path></svg>
+                        </a>
+                    </div>
+                </div>
+            </div>
+            
+            <!-- Botón para más proyectos -->
+            <div class="text-center mt-16">
+                <a href="#" class="inline-block border border-indigo-500 text-indigo-600 hover:bg-indigo-50 font-bold py-3 px-8 rounded-full transition duration-300">
+                    Ver más en GitHub
+                </a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Sección de Habilidades (Skills) -->
+    <section id="habilidades" class="py-16 sm:py-24 bg-gray-100">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <h2 class="text-4xl font-extrabold text-center mb-12 text-gray-900">
+                Mis Habilidades
+            </h2>
+            <div class="grid grid-cols-2 sm:grid-cols-3 lg:grid-cols-6 gap-6 text-center">
+                <!-- Habilidad 1: HTML/CSS -->
+                <div class="bg-white p-6 rounded-xl shadow-md border-b-4 border-orange-500">
+                    <img src="https://placehold.co/40x40/f97316/ffffff?text=HTML" alt="Icono HTML" class="mx-auto mb-3">
+                    <p class="font-semibold text-gray-700">HTML5 / CSS3</p>
+                </div>
+                <!-- Habilidad 2: JavaScript -->
+                <div class="bg-white p-6 rounded-xl shadow-md border-b-4 border-yellow-500">
+                    <img src="https://placehold.co/40x40/eab308/ffffff?text=JS" alt="Icono JavaScript" class="mx-auto mb-3">
+                    <p class="font-semibold text-gray-700">JavaScript (ES6+)</p>
+                </div>
+                <!-- Habilidad 3: React -->
+                <div class="bg-white p-6 rounded-xl shadow-md border-b-4 border-blue-500">
+                    <img src="https://placehold.co/40x40/3b82f6/ffffff?text=R" alt="Icono React" class="mx-auto mb-3">
+                    <p class="font-semibold text-gray-700">React / Next.js</p>
+                </div>
+                <!-- Habilidad 4: Node.js -->
+                <div class="bg-white p-6 rounded-xl shadow-md border-b-4 border-green-500">
+                    <img src="https://placehold.co/40x40/10b981/ffffff?text=N" alt="Icono Node.js" class="mx-auto mb-3">
+                    <p class="font-semibold text-gray-700">Node.js / Express</p>
+                </div>
+                <!-- Habilidad 5: SQL/NoSQL -->
+                <div class="bg-white p-6 rounded-xl shadow-md border-b-4 border-red-500">
+                    <img src="https://placehold.co/40x40/ef4444/ffffff?text=DB" alt="Icono Base de Datos" class="mx-auto mb-3">
+                    <p class="font-semibold text-gray-700">SQL & NoSQL (MongoDB)</p>
+                </div>
+                <!-- Habilidad 6: Git -->
+                <div class="bg-white p-6 rounded-xl shadow-md border-b-4 border-gray-700">
+                    <img src="https://placehold.co/40x40/374151/ffffff?text=Git" alt="Icono Git" class="mx-auto mb-3">
+                    <p class="font-semibold text-gray-700">Git & GitHub</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Sección de Contacto -->
+    <section id="contacto" class="py-16 sm:py-24 bg-white">
+        <div class="max-w-xl mx-auto px-4 sm:px-6 lg:px-8 text-center">
+            <h2 class="text-4xl font-extrabold text-gray-900 mb-6">
+                Hablemos de tu Proyecto
+            </h2>
+            <p class="text-xl text-gray-600 mb-8">
+                Estoy disponible para nuevas oportunidades. ¡Envíame un mensaje!
+            </p>
+            
+            <a href="mailto:tunombre@email.com" class="inline-block bg-indigo-600 hover:bg-indigo-700 text-white font-bold py-3 px-8 rounded-full transition duration-300 transform hover:scale-105 shadow-lg">
+                Enviar Correo Electrónico
+            </a>
+            
+            <div class="flex justify-center space-x-6 mt-10">
+                <!-- Icono de LinkedIn (Placeholder) -->
+                <a href="https://linkedin.com/in/tuusuario" target="_blank" class="text-gray-500 hover:text-indigo-600 transition duration-300">
+                    <svg class="w-8 h-8" fill="currentColor" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><path d="M19 0h-14c-2.761 0-5 2.239-5 5v14c0 2.761 2.239 5 5 5h14c2.762 0 5-2.239 5-5v-14c0-2.761-2.238-5-5-5zm-11 19h-3v-11h3v11zm-1.5-12.268c-.966 0-1.75-.79-1.75-1.764s.784-1.764 1.75-1.764 1.75.79 1.75 1.764-.783 1.764-1.75 1.764zm13.5 12.268h-3v-5.604c0-3.368-4-3.526-4 0v5.604h-3v-11h3v1.765c1.395-2.618 7-2.72 7 2.376v6.859z"/></svg>
+                </a>
+                <!-- Icono de GitHub (Placeholder) -->
+                <a href="https://github.com/tuusuario" target="_blank" class="text-gray-500 hover:text-indigo-600 transition duration-300">
+                    <svg class="w-8 h-8" fill="currentColor" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><path fill-rule="evenodd" clip-rule="evenodd" d="M12 0C5.372 0 0 5.372 0 12c0 5.305 3.438 9.8 8.205 11.385.6.11.82-.26.82-.577v-2.008c-3.344.73-4.04-1.608-4.04-1.608-.546-1.385-1.332-1.755-1.332-1.755-1.09-.745.085-.73.085-.73 1.205.085 1.838 1.237 1.838 1.237 1.07 1.838 2.809 1.307 3.495 1.002.108-.78.418-1.307.76-1.608-2.665-.3-5.466-1.332-5.466-5.93 0-1.307.467-2.373 1.237-3.205-.125-.3-.538-1.516.125-3.16 0 0 1-.32 3.32 1.228 1.5-.418 3.12-.418 4.62 0 2.32-1.548 3.32-1.228 3.32-1.228.663 1.644.25 2.86.125 3.16.77.832 1.237 1.9 1.237 3.205 0 4.59-2.801 5.62-5.474 5.92.428.368.818 1.096.818 2.21v3.272c0 .318.21.69.82.577C20.562 21.8 24 17.305 24 12c0-6.628-5.372-12-12-12z"/></svg>
+                </a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="bg-gray-900 text-white py-8">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 text-center text-sm">
+            <p>&copy; 2024 Diego Buri | Portafolio Desarrollador Web.</p>
+            <p class="mt-2 text-gray-400">Diseñado con Tailwind CSS y mucha pasión.</p>
+        </div>
+    </footer>
+
+</body>
+</html>

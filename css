@@ -1,0 +1,27 @@
+/* Configuración de la fuente Inter y estilos base /
+html {
+/ Desplazamiento suave para la navegación */
+scroll-behavior: smooth;
+}
+body {
+font-family: 'Inter', sans-serif;
+background-color: #f7f7f7;
+}
+
+/* Clases principales /
+.hero-background {
+/ Fondo de color vibrante para la sección principal */
+background: linear-gradient(135deg, #1f2937 0%, #0d121c 100%);
+}
+
+/* Estilos de las tarjetas de proyecto /
+.project-card {
+/ Estilo y transición para las tarjetas de proyecto /
+transition: transform 0.3s ease, box-shadow 0.3s ease;
+box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+}
+.project-card:hover {
+/ Efecto al pasar el ratón */
+transform: translateY(-5px);
+box-shadow: 0 10px 15px rgba(0, 0, 0, 0.2);
+}
